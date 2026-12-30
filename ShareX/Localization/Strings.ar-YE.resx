@@ -2367,7 +2367,7 @@
     <value>تم تعطيل اختصارات لوحة المفاتيح.</value>
   </data>
   <data name="TaskHelpers_ToggleHotkeys_Hotkeys_enabled_" xml:space="preserve">
-    <value>تم تعطيل اختصارات لوحة المفاتيح.</value>
+    <value>تم تفعيل اختصارات لوحة المفاتيح.</value>
   </data>
   <data name="TaskListView_Elapsed" xml:space="preserve">
     <value>المنقضي</value>

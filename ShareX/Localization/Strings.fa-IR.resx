@@ -2367,7 +2367,7 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>کلیدهای میانبر غیرفعال شدند.</value>
   </data>
   <data name="TaskHelpers_ToggleHotkeys_Hotkeys_enabled_" xml:space="preserve">
-    <value>کلیدهای میانبر غیرفعال شدند.</value>
+    <value>کلیدهای میانبر فعال شدند.</value>
   </data>
   <data name="TaskListView_Elapsed" xml:space="preserve">
     <value>زمان گذشته</value>

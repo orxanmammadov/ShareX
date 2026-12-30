@@ -458,7 +458,7 @@
     <value>Click pentru a începe înregistrarea.</value>
   </data>
   <data name="ScreenRecordForm_StartRecording_Click_tray_icon_to_stop_recording_" xml:space="preserve">
-    <value>Click pentru a începe înregistrarea.</value>
+    <value>Click pentru a opri înregistrarea.</value>
   </data>
   <data name="ScreenRecordForm_StartRecording_Encoding___" xml:space="preserve">
     <value>Se codifică...</value>

@@ -2367,7 +2367,7 @@ Pretende cancelar a gravação de ecrã ativa?</value>
     <value>Teclas de atalho desativadas.</value>
   </data>
   <data name="TaskHelpers_ToggleHotkeys_Hotkeys_enabled_" xml:space="preserve">
-    <value>Teclas de atalho desativadas.</value>
+    <value>Teclas de atalho ativadas.</value>
   </data>
   <data name="TaskListView_Elapsed" xml:space="preserve">
     <value>Tempo decorrido</value>
